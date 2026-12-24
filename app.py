@@ -3,7 +3,7 @@ APP_NAME = "DevOps Collaboration Lab"
 VERSION = "1.0.0"
 
 def get_welcome_message():
-    return "Welcome to our team project!"
+    return "Welcome to our team my man!"
 
 if __name__ == "__main__":
     print(f"{APP_NAME} v{VERSION}: {get_welcome_message()}")
